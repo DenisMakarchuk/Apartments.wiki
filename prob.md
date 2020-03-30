@@ -1,1 +1,0 @@
-The seed entity for entity type 'Country' cannot be added because a default value was provided for the required property 'Id'. Please provide a value different from '00000000-0000-0000-0000-000000000000'.
